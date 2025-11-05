@@ -1,0 +1,23 @@
+meta {
+  name: [POST] Registrar Cliente
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:3000/api/auth/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "nombre_usuario": "test@usuario.com",
+      "contrasenia": "password123"
+  }
+}
+
+settings {
+  encodeUrl: true
+  timeout: 0
+}

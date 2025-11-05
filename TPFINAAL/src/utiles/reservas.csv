@@ -1,0 +1,4 @@
+ID,Fecha Reserva,Salón,Turno,Cliente,Celular,Temática,Servicios,Importe Salón,Importe Total
+1,Wed Oct 08 2025 00:00:00 GMT-0300 (hora estándar de Argentina),Principal,1,Alberto López,,Plim plim,"Mozos, Tarjetas de invitación, Mesa dulce, Sonido",,200000.00
+2,Wed Oct 08 2025 00:00:00 GMT-0300 (hora estándar de Argentina),Secundario,1,Alberto López,,Messi,"Mesa dulce, Sonido",,100000.00
+3,Wed Oct 08 2025 00:00:00 GMT-0300 (hora estándar de Argentina),Secundario,1,Pamela Gómez,,Palermo,"Mozos, Tarjetas de invitación, Mesa dulce, Sonido",,500000.00

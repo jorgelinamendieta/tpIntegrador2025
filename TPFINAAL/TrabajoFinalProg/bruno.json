@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "TrabajoFinalProg",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
